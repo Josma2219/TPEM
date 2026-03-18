@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Clima preferido</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="page-shell">
+      <section class="section-block">
+        <span class="tag-soft">Preferencias</span>
+        <h1>Clima preferido</h1>
+        <p class="descripcion">
+          Selecciona el tipo de clima que prefieres para tus futuros viajes.
+        </p>
+      </section>
+
+      <section class="section-block checklist-vertical">
+        <div class="check-item-card">
+          <span>Tropical</span>
+          <label class="check-option">
+            <input type="checkbox" value="tropical" />
+          </label>
+        </div>
+
+        <div class="check-item-card">
+          <span>Templado</span>
+          <label class="check-option">
+            <input type="checkbox" value="templado" />
+          </label>
+        </div>
+
+        <div class="check-item-card">
+          <span>Frío</span>
+          <label class="check-option">
+            <input type="checkbox" value="frio" />
+          </label>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="botones-inferiores">
+          <button id="backBtn">Volver</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="pref_clima.js"></script>
+  </body>
+</html>

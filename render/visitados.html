@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Países Visitados</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="page-shell">
+      <section class="section-block">
+        <span class="tag-soft">Perfil del viajero</span>
+        <h1>Países visitados</h1>
+
+        <p class="descripcion">
+          Selecciona los países que ya has visitado. Esta información se guardará en
+          tu perfil y se utilizará para futuras recomendaciones.
+        </p>
+      </section>
+
+      <section class="section-block">
+        <div class="acciones-superiores">
+          <input
+            type="text"
+            id="buscador"
+            placeholder="Buscar país..."
+            autocomplete="off"
+          />
+          <span id="contador" class="tag-soft"></span>
+        </div>
+
+        <div id="mensaje"></div>
+
+        <div id="listaPaises" class="grid-paises"></div>
+      </section>
+
+      <section class="section-block">
+        <div class="botones-inferiores">
+          <button id="backBtn">Volver</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="visitados.js"></script>
+  </body>
+</html>

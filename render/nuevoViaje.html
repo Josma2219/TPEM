@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Generar plan</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="page-shell">
+      <section class="section-block">
+        <span class="tag-soft">Planificación automática</span>
+        <h1>Generar plan de viaje</h1>
+
+        <p class="descripcion">
+          Esta sección utilizará tu perfil de viajero para generar
+          recomendaciones automáticas mediante lógica en Prolog y luego
+          explicarlas con inteligencia artificial.
+        </p>
+      </section>
+
+      <section class="section-block">
+        <div class="form-box">
+          <h3>El sistema tomará en cuenta:</h3>
+
+          <div class="checklist-vertical">
+            <div class="check-item-card">
+              <span>Países visitados</span>
+            </div>
+
+            <div class="check-item-card">
+              <span>Intereses</span>
+            </div>
+
+            <div class="check-item-card">
+              <span>Presupuesto</span>
+            </div>
+
+            <div class="check-item-card">
+              <span>Clima preferido</span>
+            </div>
+
+            <div class="check-item-card">
+              <span>Tipo de viaje</span>
+            </div>
+          </div>
+
+          <div id="mensaje"></div>
+
+          <div class="actions-grid">
+            <button id="generarBtn">Generar plan</button>
+            <button id="preferenciasBtn">Cambiar preferencias</button>
+            <button id="verPlanesBtn">Ver planes guardados</button>
+            <button id="backBtn">Volver al menú</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="loaderOverlay" class="loader-overlay hidden">
+      <div class="travel-loader">
+        <div class="orbit orbit-1">
+          <div class="plane">✈</div>
+        </div>
+
+        <div class="planet">
+          <img
+            src="../assets/loader/tierra.png"
+            alt="Planeta Tierra"
+            class="planet-image"
+          />
+          <div class="planet-shadow"></div>
+        </div>
+      </div>
+
+      <div class="loader-text-wrap">
+        <h2>Generando tu plan de viaje...</h2>
+        <p>Analizando destinos, intereses, clima, presupuesto y ruta ideal.</p>
+      </div>
+    </div>
+
+    <script src="nuevoviaje.js"></script>
+  </body>
+</html>

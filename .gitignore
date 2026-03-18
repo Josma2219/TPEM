@@ -1,0 +1,33 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Electron build / empaquetados
+dist/
+build/
+out/
+release/
+
+# Base de datos local
+backend/travel.db
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Logs
+logs/
+*.log
+
+# SO / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
