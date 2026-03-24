@@ -4,7 +4,7 @@ const username = localStorage.getItem("username");
 if (!userId || !username) {
   window.location.href = "login.html";
 }
-
+mountSidebar("visitados");
 const API_URL = "http://localhost:3000";
 
 const lista = document.getElementById("listaPaises");

@@ -4,16 +4,15 @@ require("../backend/server");
 
 function createWindow() {
   const win = new BrowserWindow({
-    width: 1200,
-    height: 1000,
+    icon: path.join(__dirname, "../assets/icon.png"),
+    width: 1600,
+    height: 1400,
 
-    minWidth: 1200,
-    minHeight: 1000,
+    minWidth: 1600,
+    minHeight: 1400,
 
-    maxWidth: 1200,
-    maxHeight: 1000,
-
-    resizable: false,
+    resizable: true,
+    
 
     webPreferences: {
       preload: path.join(__dirname, "preload.js"),

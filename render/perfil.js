@@ -4,7 +4,7 @@ const username = localStorage.getItem("username");
 if (!userId || !username) {
   window.location.href = "login.html";
 }
-
+mountSidebar("perfil");
 const API = "http://localhost:3000";
 
 const mensaje = document.getElementById("mensaje");

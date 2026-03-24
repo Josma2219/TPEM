@@ -5,31 +5,44 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Presupuesto</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="layout.css" />
   </head>
 
-  <body>
-    <main class="page-shell">
-      <section class="section-block">
-        <span class="tag-soft">Preferencias</span>
-        <h1>Presupuesto de viaje</h1>
-        <p class="descripcion">
-          Ajusta el rango de presupuesto que prefieres para tus recomendaciones.
-        </p>
-      </section>
+  <body class="dashboard-body">
+    <div class="app-layout">
+      <div id="sidebarMount"></div>
 
-      <section class="section-block">
-        <div class="form-box">
-          <input type="range" min="1" max="3" id="presupuesto" />
-          <p id="valor" class="tag-soft">medio</p>
-
-          <div class="botones-inferiores">
-            <button id="guardarBtn">Guardar</button>
-            <button id="backBtn">Volver</button>
+      <main class="main-area">
+        <header class="topbar">
+          <div>
+            <div class="topbar-title">Presupuesto</div>
+            <div class="topbar-subtitle">Define tu nivel de gasto</div>
           </div>
-        </div>
-      </section>
-    </main>
+        </header>
 
+        <section class="content-area">
+          <div class="view-shell">
+            <section class="dashboard-content-panel">
+              <h1>Presupuesto</h1>
+
+              <input type="range" min="1" max="3" id="presupuesto" />
+
+              <p id="valor"></p>
+
+              <div class="botones-inferiores">
+                <button id="guardarBtn">Guardar</button>
+                <button id="backBtn">Volver</button>
+              </div>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="sidebar.js"></script>
+    <script>
+      mountSidebar("preferencias");
+    </script>
     <script src="pref_presupuesto.js"></script>
   </body>
 </html>

@@ -5,58 +5,125 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Generar plan</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="layout.css" />
   </head>
 
-  <body>
-    <main class="page-shell">
-      <section class="section-block">
-        <span class="tag-soft">Planificación automática</span>
-        <h1>Generar plan de viaje</h1>
+  <body class="dashboard-body">
+    <div class="app-layout">
+      <div id="sidebarMount"></div>
 
-        <p class="descripcion">
-          Esta sección utilizará tu perfil de viajero para generar
-          recomendaciones automáticas mediante lógica en Prolog y luego
-          explicarlas con inteligencia artificial.
-        </p>
-      </section>
-
-      <section class="section-block">
-        <div class="form-box">
-          <h3>El sistema tomará en cuenta:</h3>
-
-          <div class="checklist-vertical">
-            <div class="check-item-card">
-              <span>Países visitados</span>
-            </div>
-
-            <div class="check-item-card">
-              <span>Intereses</span>
-            </div>
-
-            <div class="check-item-card">
-              <span>Presupuesto</span>
-            </div>
-
-            <div class="check-item-card">
-              <span>Clima preferido</span>
-            </div>
-
-            <div class="check-item-card">
-              <span>Tipo de viaje</span>
+      <main class="main-area">
+        <header class="topbar">
+          <div>
+            <div class="topbar-title">Generación de plan</div>
+            <div class="topbar-subtitle">
+              Crea una recomendación automática a partir de tu perfil
             </div>
           </div>
+        </header>
 
-          <div id="mensaje"></div>
+        <section class="content-area">
+          <div class="view-shell">
+            <section class="dashboard-content-panel">
+              <span class="tag-soft">Planificación automática</span>
+              <h1>Generar plan de viaje</h1>
 
-          <div class="actions-grid">
-            <button id="generarBtn">Generar plan</button>
-            <button id="preferenciasBtn">Cambiar preferencias</button>
-            <button id="verPlanesBtn">Ver planes guardados</button>
-            <button id="backBtn">Volver al menú</button>
+              <p class="descripcion">
+                El sistema usará tu historial, intereses y preferencias para construir
+                una recomendación mediante Prolog y luego explicarla con IA.
+              </p>
+
+              <div class="checklist-vertical">
+                <div class="check-item-card">
+                  <span>Países visitados</span>
+                  <div class="dashboard-actions" style="margin-top: 0; width: 320px;">
+                    <button id="seleccionarPaisesBtn">Seleccionar países</button>
+                  </div>
+                </div>
+
+                <div class="check-item-card">
+                  <span>Presupuesto</span>
+                  <div style="width: 320px;">
+                    <select id="presupuestoSelect">
+                      <option value="">Seleccionar presupuesto</option>
+                      <option value="bajo">Bajo</option>
+                      <option value="medio">Medio</option>
+                      <option value="alto">Alto</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="check-item-card">
+                  <span>Clima preferido</span>
+                  <div style="width: 320px;">
+                    <select id="climaSelect">
+                      <option value="">Seleccionar clima</option>
+                      <option value="tropical">Tropical</option>
+                      <option value="templado">Templado</option>
+                      <option value="frio">Frío</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="check-item-card" style="align-items: flex-start;">
+                  <span style="padding-top: 12px;">Intereses</span>
+
+                  <div style="width: 320px; display: flex; flex-direction: column; gap: 10px;">
+                    <select id="interesSelect">
+                      <option value="">Seleccionar interés</option>
+                      <option value="gastronomia">Gastronomía</option>
+                      <option value="historia">Historia</option>
+                      <option value="arte">Arte</option>
+                      <option value="museos">Museos</option>
+                      <option value="arquitectura">Arquitectura</option>
+                      <option value="vida nocturna">Vida nocturna</option>
+                      <option value="naturaleza">Naturaleza</option>
+                      <option value="ecoturismo">Ecoturismo</option>
+                      <option value="aventura">Aventura</option>
+                      <option value="playa">Playa</option>
+                      <option value="montana">Montaña</option>
+                      <option value="tecnologia">Tecnología</option>
+                      <option value="compras">Compras</option>
+                      <option value="fotografia">Fotografía</option>
+                      <option value="senderismo">Senderismo</option>
+                      <option value="cultura local">Cultura local</option>
+                      <option value="islas">Islas</option>
+                      <option value="parques tematicos">Parques temáticos</option>
+                    </select>
+
+                    <button id="agregarInteresBtn" type="button">Agregar interés</button>
+
+                    <div id="interesesActuales"></div>
+                  </div>
+                </div>
+
+                <div class="check-item-card">
+                  <span>Tipo de viaje</span>
+                  <div style="width: 320px;">
+                    <select id="tipoViajeSelect">
+                      <option value="">Seleccionar tipo de viaje</option>
+                      <option value="cultural">Cultural</option>
+                      <option value="aventura">Aventura</option>
+                      <option value="relajacion">Relajación</option>
+                      <option value="gastronomia">Gastronomía</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div id="mensaje"></div>
+
+              <div class="actions-grid">
+                <button id="generarBtn">Generar plan</button>
+                <button id="preferenciasBtn">Cambiar preferencias</button>
+                <button id="verPlanesBtn">Ver planes guardados</button>
+                <button id="backBtn">Volver al menú</button>
+              </div>
+            </section>
           </div>
-        </div>
-      </section>
-    </main>
+        </section>
+      </main>
+    </div>
 
     <div id="loaderOverlay" class="loader-overlay hidden">
       <div class="travel-loader">
@@ -80,6 +147,7 @@
       </div>
     </div>
 
+    <script src="sidebar.js"></script>
     <script src="nuevoviaje.js"></script>
   </body>
 </html>

@@ -5,32 +5,46 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Planes generados</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="layout.css" />
   </head>
 
-  <body>
-    <main class="page-shell">
-      <section class="section-block">
-        <span class="tag-soft">Resultados inteligentes</span>
-        <h1>Planes generados</h1>
-        <p class="descripcion">
-          Aquí aparecerán los planes de viaje creados automáticamente por el sistema
-          a partir de tu perfil, tus preferencias y la lógica implementada en Prolog.
-        </p>
-      </section>
+  <body class="dashboard-body">
+    <div class="app-layout">
+      <div id="sidebarMount"></div>
 
-      <section class="section-block">
-        <div id="mensaje"></div>
-        <div id="listaPlanes" class="planes-grid"></div>
-      </section>
+      <main class="main-area">
+        <header class="topbar">
+          <div>
+            <div class="topbar-title">Planes guardados</div>
+            <div class="topbar-subtitle">Consulta, revisa y elimina tus planes generados</div>
+          </div>
+        </header>
 
-      <section class="section-block">
-        <div class="botones-inferiores">
-          <button id="nuevoPlanBtn">Ir a generar plan</button>
-          <button id="backBtn">Volver al menú</button>
-        </div>
-      </section>
-    </main>
+        <section class="content-area">
+          <div class="view-shell">
+            <section class="dashboard-content-panel">
+              <span class="tag-soft">Resultados inteligentes</span>
+              <h1>Planes generados</h1>
 
+              <p class="descripcion">
+                Aquí aparecerán los planes generados automáticamente a partir de tu perfil
+                y tus preferencias de viaje.
+              </p>
+
+              <div id="mensaje"></div>
+              <div id="listaPlanes" class="planes-grid"></div>
+
+              <div class="botones-inferiores">
+                <button id="nuevoPlanBtn">Ir a generar plan</button>
+                <button id="backBtn">Volver al menú</button>
+              </div>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="sidebar.js"></script>
     <script src="planes.js"></script>
   </body>
 </html>

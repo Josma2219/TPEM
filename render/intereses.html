@@ -5,33 +5,46 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Intereses</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="layout.css" />
   </head>
 
-  <body>
-    <main class="page-shell">
-      <section class="section-block">
-        <span class="tag-soft">Perfil del viajero</span>
-        <h1>Intereses del viajero</h1>
+  <body class="dashboard-body">
+    <div class="app-layout">
+      <div id="sidebarMount"></div>
 
-        <p class="descripcion">
-          Selecciona las experiencias o actividades que más te interesan cuando viajas.
-          Esta información se utilizará para generar recomendaciones más personalizadas.
-        </p>
+      <main class="main-area">
+        <header class="topbar">
+          <div>
+            <div class="topbar-title">Intereses del viajero</div>
+            <div class="topbar-subtitle">Selecciona las experiencias que más te gustan</div>
+          </div>
+        </header>
 
-        <div id="mensaje"></div>
-      </section>
+        <section class="content-area">
+          <div class="view-shell">
+            <section class="dashboard-content-panel">
+              <span class="tag-soft">Perfil del viajero</span>
+              <h1>Intereses del viajero</h1>
 
-      <section class="section-block">
-        <div id="listaIntereses" class="grid-paises"></div>
-      </section>
+              <p class="descripcion">
+                Selecciona las experiencias o actividades que más te interesan cuando viajas.
+                Esta información se utilizará para generar recomendaciones más personalizadas.
+              </p>
 
-      <section class="section-block">
-        <div class="botones-inferiores">
-          <button id="backBtn">Volver</button>
-        </div>
-      </section>
-    </main>
+              <div id="mensaje"></div>
 
+              <div id="listaIntereses" class="grid-paises"></div>
+
+              <div class="botones-inferiores">
+                <button id="backBtn">Volver</button>
+              </div>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="sidebar.js"></script>
     <script src="intereses.js"></script>
   </body>
 </html>

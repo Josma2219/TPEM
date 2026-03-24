@@ -5,55 +5,61 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Tipo de viaje</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="layout.css" />
   </head>
 
-  <body>
-    <main class="page-shell">
-      <section class="section-block">
-        <span class="tag-soft">Preferencias</span>
-        <h1>Tipo de viaje</h1>
-        <p class="descripcion">
-          Elige el estilo de experiencia que más se ajusta a tu forma de viajar.
-        </p>
-      </section>
+  <body class="dashboard-body">
+    <div class="app-layout">
+      <div id="sidebarMount"></div>
 
-      <section class="section-block checklist-vertical">
-        <div class="check-item-card">
-          <span>Cultural</span>
-          <label class="check-option">
-            <input type="checkbox" value="cultural" />
-          </label>
-        </div>
+      <main class="main-area">
+        <header class="topbar">
+          <div>
+            <div class="topbar-title">Tipo de viaje</div>
+            <div class="topbar-subtitle">Define tu estilo de viaje</div>
+          </div>
+        </header>
 
-        <div class="check-item-card">
-          <span>Aventura</span>
-          <label class="check-option">
-            <input type="checkbox" value="aventura" />
-          </label>
-        </div>
+        <section class="content-area">
+          <div class="view-shell">
+            <section class="dashboard-content-panel">
+              <h1>Tipo de viaje</h1>
 
-        <div class="check-item-card">
-          <span>Relajación</span>
-          <label class="check-option">
-            <input type="checkbox" value="relajacion" />
-          </label>
-        </div>
+              <div class="checklist-vertical">
+                <label class="check-item-card">
+                  <span>Cultural</span>
+                  <input type="checkbox" value="cultural" />
+                </label>
 
-        <div class="check-item-card">
-          <span>Gastronomía</span>
-          <label class="check-option">
-            <input type="checkbox" value="gastronomia" />
-          </label>
-        </div>
-      </section>
+                <label class="check-item-card">
+                  <span>Aventura</span>
+                  <input type="checkbox" value="aventura" />
+                </label>
 
-      <section class="section-block">
-        <div class="botones-inferiores">
-          <button id="backBtn">Volver</button>
-        </div>
-      </section>
-    </main>
+                <label class="check-item-card">
+                  <span>Relajación</span>
+                  <input type="checkbox" value="relajacion" />
+                </label>
 
+                <label class="check-item-card">
+                  <span>Gastronomía</span>
+                  <input type="checkbox" value="gastronomia" />
+                </label>
+              </div>
+
+              <div class="botones-inferiores">
+                <button id="backBtn">Volver</button>
+              </div>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="sidebar.js"></script>
+    <script>
+      mountSidebar("preferencias");
+    </script>
     <script src="pref_tipo_viaje.js"></script>
   </body>
 </html>

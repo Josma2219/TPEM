@@ -7,20 +7,37 @@
     <link rel="stylesheet" href="style.css" />
   </head>
 
-  <body>
-    <div class="login-box">
-      <h2>Travel AI Planner</h2>
+  <body class="login-body">
+    <main class="page-shell">
+      <section class="login-wrapper">
+        
+        <!-- LOGO -->
+        <img
+          src="../assets/icon.png"
+          alt="Logo TPEM"
+          class="login-logo"
+        />
 
-      <input
-        type="text"
-        id="username"
-        placeholder="Nombre de usuario"
-        autocomplete="off"
-        required
-      />
+        <div class="login-box modern-login">
+          <h2>Travel AI Planner</h2>
 
-      <button id="loginBtn">Entrar</button>
-    </div>
+          <p class="login-subtitle">
+            Ingresa tu usuario para comenzar tu experiencia de viaje
+          </p>
+
+          <input
+            type="text"
+            id="username"
+            placeholder="Nombre de usuario"
+            autocomplete="off"
+            required
+          />
+
+          <button id="loginBtn">Entrar</button>
+        </div>
+
+      </section>
+    </main>
 
     <script src="login.js"></script>
   </body>

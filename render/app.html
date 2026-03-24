@@ -5,39 +5,71 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>TPEM</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="layout.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
   </head>
 
-  <body>
-    <main class="page-shell">
-      <section class="section-block">
-        <span class="tag-soft">Panel principal</span>
-        <h1 id="welcomeTitle"></h1>
-        <p class="descripcion">
-          Desde aquí puedes gestionar tu perfil de viajero, registrar tus gustos y
-          generar planes personalizados automáticamente.
-        </p>
-      </section>
+  <body class="dashboard-body">
+    <div class="app-layout">
+      <div id="sidebarMount"></div>
 
-      <section class="section-block">
-        <h2>Menú principal</h2>
+      <main class="main-area">
+        <header class="topbar">
+          <div>
+            <div class="topbar-title">Dashboard principal</div>
+            <div class="topbar-subtitle">Explora países y navega por tu perfil de viaje</div>
+          </div>
+        </header>
 
-        <div class="menu-grid">
-          <button id="visitadosBtn">Países visitados</button>
-          <button id="interesesBtn">Intereses</button>
-          <button id="preferenciasBtn">Preferencias</button>
-          <button id="nuevoViajeBtn">Nuevo plan de viaje</button>
-          <button id="planesBtn">Planes generados</button>
-          <button id="perfilBtn">Perfil</button>
-        </div>
-      </section>
+        <section class="content-area" id="seccion-mapa">
+          <div class="view-shell" id="seccion-mapa">
+            <div class="dashboard-grid">
+              <section class="dashboard-map-panel">
+                <h1 id="welcomeTitle"></h1>
 
-      <section class="section-block">
-        <div class="botones-inferiores">
-          <button id="logoutBtn">Cerrar sesión</button>
-        </div>
-      </section>
-    </main>
+                <p class="descripcion">
+                  Explora el mapa mundial, haz zoom, desplázate y selecciona países
+                  para ver su información dentro del catálogo.
+                </p>
 
+                <div class="dashboard-stats">
+                  <div class="stat-card">
+                    <div class="stat-label">Países visitados</div>
+                    <div id="statVisitados" class="stat-value">0</div>
+                  </div>
+
+                  <div class="stat-card">
+                    <div class="stat-label">Intereses</div>
+                    <div id="statIntereses" class="stat-value">0</div>
+                  </div>
+
+                  <div class="stat-card">
+                    <div class="stat-label">Planes generados</div>
+                    <div id="statPlanes" class="stat-value">0</div>
+                  </div>
+                </div>
+
+                <div id="mainMap"></div>
+              </section>
+
+              <aside class="dashboard-side-panel">
+                <div id="countryInfo" class="country-info-card">
+                  <p class="country-info-empty">
+                    Selecciona un país del mapa para ver su descripción aquí.
+                  </p>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="sidebar.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script src="app.js"></script>
   </body>
 </html>

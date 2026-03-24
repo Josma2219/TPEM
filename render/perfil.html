@@ -5,59 +5,72 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Perfil</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="layout.css" />
   </head>
 
-  <body>
-    <main class="page-shell">
-      <section class="section-block">
-        <span class="tag-soft">Resumen del viajero</span>
-        <h1>Perfil del usuario</h1>
+  <body class="dashboard-body">
+    <div class="app-layout">
+      <div id="sidebarMount"></div>
 
-        <p class="descripcion">
-          Aquí puedes ver un resumen general de tu información dentro de Travel AI Planner.
-        </p>
-
-        <div id="mensaje"></div>
-      </section>
-
-      <section class="section-block">
-        <div class="perfil-grid">
-          <div class="perfil-card">
-            <h3>Usuario</h3>
-            <p><strong>Nombre:</strong> <span id="nombreUsuario">-</span></p>
+      <main class="main-area">
+        <header class="topbar">
+          <div>
+            <div class="topbar-title">Perfil del usuario</div>
+            <div class="topbar-subtitle">Resumen general de tu información de viaje</div>
           </div>
+        </header>
 
-          <div class="perfil-card">
-            <h3>Países visitados</h3>
-            <p><strong>Total:</strong> <span id="totalPaises">0</span></p>
+        <section class="content-area">
+          <div class="view-shell">
+            <section class="dashboard-content-panel">
+              <span class="tag-soft">Resumen del viajero</span>
+              <h1>Perfil del usuario</h1>
+
+              <p class="descripcion">
+                Aquí puedes ver un resumen general de tu información dentro de Travel AI Planner.
+              </p>
+
+              <div id="mensaje"></div>
+
+              <div class="perfil-grid">
+                <div class="perfil-card">
+                  <h3>Usuario</h3>
+                  <p><strong>Nombre:</strong> <span id="nombreUsuario">-</span></p>
+                </div>
+
+                <div class="perfil-card">
+                  <h3>Países visitados</h3>
+                  <p><strong>Total:</strong> <span id="totalPaises">0</span></p>
+                </div>
+
+                <div class="perfil-card">
+                  <h3>Preferencias</h3>
+                  <p><strong>Clima:</strong> <span id="climaPreferido">No definido</span></p>
+                  <p><strong>Presupuesto:</strong> <span id="presupuestoPreferido">No definido</span></p>
+                  <p><strong>Tipo de viaje:</strong> <span id="tipoViajePreferido">No definido</span></p>
+                </div>
+
+                <div class="perfil-card">
+                  <h3>Intereses</h3>
+                  <p><strong>Total:</strong> <span id="totalIntereses">0</span></p>
+                </div>
+
+                <div class="perfil-card">
+                  <h3>Planes guardados</h3>
+                  <p><strong>Total:</strong> <span id="totalPlanes">0</span></p>
+                </div>
+              </div>
+
+              <div class="botones-inferiores">
+                <button id="backBtn">Volver al menú</button>
+              </div>
+            </section>
           </div>
+        </section>
+      </main>
+    </div>
 
-          <div class="perfil-card">
-            <h3>Preferencias</h3>
-            <p><strong>Clima:</strong> <span id="climaPreferido">No definido</span></p>
-            <p><strong>Presupuesto:</strong> <span id="presupuestoPreferido">No definido</span></p>
-            <p><strong>Tipo de viaje:</strong> <span id="tipoViajePreferido">No definido</span></p>
-          </div>
-
-          <div class="perfil-card">
-            <h3>Intereses</h3>
-            <p><strong>Total:</strong> <span id="totalIntereses">0</span></p>
-          </div>
-
-          <div class="perfil-card">
-            <h3>Planes guardados</h3>
-            <p><strong>Total:</strong> <span id="totalPlanes">0</span></p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section-block">
-        <div class="botones-inferiores">
-          <button id="backBtn">Volver al menú</button>
-        </div>
-      </section>
-    </main>
-
+    <script src="sidebar.js"></script>
     <script src="perfil.js"></script>
   </body>
 </html>

@@ -1,6 +1,6 @@
 const userId = localStorage.getItem("userId");
 const username = localStorage.getItem("username");
-
+mountSidebar("planes");
 if (!userId || !username) {
   window.location.href = "login.html";
 }

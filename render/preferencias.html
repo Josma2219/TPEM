@@ -5,34 +5,46 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Preferencias</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="layout.css" />
   </head>
 
-  <body>
-    <main class="page-shell">
-      <section class="section-block">
-        <span class="tag-soft">Configuración del viajero</span>
-        <h1>Preferencias de viaje</h1>
-        <p class="descripcion">
-          Configura las características generales de tus viajes para que el sistema
-          pueda recomendarte destinos que encajen mejor contigo.
-        </p>
-      </section>
+  <body class="dashboard-body">
+    <div class="app-layout">
+      <div id="sidebarMount"></div>
 
-      <section class="section-block">
-        <div class="menu-grid">
-          <button id="climaBtn">Clima</button>
-          <button id="presupuestoBtn">Presupuesto</button>
-          <button id="tipoViajeBtn">Tipo de viaje</button>
-        </div>
-      </section>
+      <main class="main-area">
+        <header class="topbar">
+          <div>
+            <div class="topbar-title">Preferencias</div>
+            <div class="topbar-subtitle">Configura tu perfil de viajero</div>
+          </div>
+        </header>
 
-      <section class="section-block">
-        <div class="botones-inferiores">
-          <button id="backBtn">Volver</button>
-        </div>
-      </section>
-    </main>
+        <section class="content-area">
+          <div class="view-shell">
+            <section class="dashboard-content-panel">
+              <span class="tag-soft">Configuración</span>
+              <h1>Preferencias de viaje</h1>
 
+              <div class="menu-grid">
+                <button id="climaBtn">Clima</button>
+                <button id="presupuestoBtn">Presupuesto</button>
+                <button id="tipoViajeBtn">Tipo de viaje</button>
+              </div>
+
+              <div class="botones-inferiores">
+                <button id="backBtn">Volver</button>
+              </div>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="sidebar.js"></script>
+    <script>
+      mountSidebar("preferencias");
+    </script>
     <script src="preferencias.js"></script>
   </body>
 </html>

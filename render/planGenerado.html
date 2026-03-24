@@ -5,35 +5,66 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Plan generado</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="layout.css" />
   </head>
 
-  <body>
-    <main class="page-shell">
-      <section class="section-block">
-        <span class="tag-soft">Resultado generado</span>
-        <h1>Tu nuevo plan generado</h1>
+  <body class="dashboard-body">
+    <div class="app-layout">
+      <div id="sidebarMount"></div>
 
-        <p class="descripcion">
-          Aquí puedes ver el plan de viaje que se acaba de generar automáticamente
-          con base en tu perfil y tus preferencias.
-        </p>
+      <main class="main-area">
+        <header class="topbar">
+          <div>
+            <div class="topbar-title">Plan generado</div>
+            <div class="topbar-subtitle">Resultado de la planificación automática</div>
+          </div>
+        </header>
 
-        <div id="mensaje"></div>
-      </section>
+        <section class="content-area">
+          <div class="view-shell">
+            <div class="plan-generated-layout">
+              <section class="dashboard-content-panel">
+                <span class="tag-soft">Resultado</span>
+                <h1>Tu nuevo plan generado</h1>
 
-      <section class="section-block">
-        <div id="planDetalle" class="plan-detalle-card"></div>
-      </section>
+                <p class="descripcion">
+                  Aquí puedes ver el plan que se acaba de generar automáticamente.
+                </p>
 
-      <section class="section-block">
-        <div class="botones-inferiores">
-          <button id="verTodosBtn">Ver todos los planes</button>
-          <button id="nuevoPlanBtn">Generar otro plan</button>
-          <button id="backBtn">Volver al menú</button>
-        </div>
-      </section>
-    </main>
+                <div id="mensaje"></div>
+                <div id="planDetalle" class="plan-detalle-card"></div>
 
+                <div class="botones-inferiores">
+                  <button id="verTodosBtn">Ver todos los planes</button>
+                  <button id="nuevoPlanBtn">Generar otro plan</button>
+                  <button id="backBtn">Volver al menú</button>
+                </div>
+              </section>
+
+              <aside class="dashboard-side-panel">
+                <div class="country-info-card">
+                  <h3>Países recomendados</h3>
+                  <p class="descripcion-corta">
+                    Aquí se muestran las fichas de los países incluidos en tu recomendación.
+                  </p>
+
+                  <div id="paisesRecomendadosPanel" class="country-specs-grid">
+                    <p class="country-info-empty">
+                      Cargando información de los países recomendados...
+                    </p>
+                  </div>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="sidebar.js"></script>
+    <script>
+      mountSidebar("planes");
+    </script>
     <script src="planGenerado.js"></script>
   </body>
 </html>
