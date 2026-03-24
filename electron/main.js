@@ -5,8 +5,8 @@ require("../backend/server");
 function createWindow() {
   const win = new BrowserWindow({
     icon: path.join(__dirname, "../assets/icon.png"),
-    width: 1600,
-    height: 1400,
+    width: 2000,
+    height: 1600,
 
     minWidth: 1600,
     minHeight: 1400,
